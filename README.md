@@ -1,4 +1,4 @@
-### Hi there 👋
+## Hi there, I'm Zephyr Easton 👋
 
 <!--
 **leng-yd/leng-yd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,15 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+I'm a first-year undergraduate student at [South China University of Technology](https://en.wikipedia.org/wiki/South_China_University_of_Technology) (SCUT), majoring in Software Engineering.
 
-- 🧑‍💻 A student & programmer who pursues excellence and is keen on front-end development
-
-- ✍️ Like to write essays(The writing may be not good, please give me more advice!)
-
-- 🧪 Also likes to learn mathematics, physics and chemistry (Doing such experiments are really interesting ~)
-
-- 🎆 If we have ideals, abilities and responsibilities, the country will have a future and the nation will have hope
-
-- 📚 Like to read everything in the world
-
-- 🌟 Willing to strive for the ideal! (For the people of the world!)
+My interests lie in artificial intelligence, with a particular focus on LLMs and embodied AI. Currently, I'm exploring deep learning through textbooks.
